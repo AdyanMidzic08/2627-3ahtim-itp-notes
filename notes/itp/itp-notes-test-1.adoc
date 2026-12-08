@@ -1,14 +1,25 @@
 = ITP 1. Test – Lernunterlage Projektmanagement
 :toc: left
 :toclevels: 2
-:imagesdir: ../images
 
 Alles für den Test: Projektgrundlagen, Klassifikation, Geschichte, Projekterfolg, Vorgehensmodelle und Kreativitätstechniken.
 Ganz unten gibt es einen Selbsttest mit Lösungen.
 
 == Grundlagen: BWL, Organisation, Projektmanagement
 
-image::bwl-org-pm.svg["BWL enthält Organisation, Organisation enthält Projektmanagement",width=560]
+++++
+<svg style="width:100%;max-width:560px;height:auto;display:block;margin:1em 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica,Arial,sans-serif">
+<rect width="640" height="300" fill="#fff"/>
+<rect x="10" y="10" width="620" height="280" rx="16" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+<text x="30" y="42" font-size="22" font-weight="700" fill="#1e3a8a">BWL</text><text x="100" y="42" font-size="16" fill="#1e3a8a">→ das WAS (Rahmen und Ziele)</text>
+<rect x="40" y="65" width="560" height="205" rx="14" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="60" y="97" font-size="22" font-weight="700" fill="#1d4ed8">Organisation</text><text x="210" y="97" font-size="16" fill="#1d4ed8">→ das WIE (Struktur)</text>
+<rect x="75" y="120" width="490" height="125" rx="12" fill="#ff5c8a" stroke="#9d174d" stroke-width="2"/>
+<text x="320" y="170" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">Projektmanagement</text>
+<text x="320" y="202" font-size="16" fill="#fff" text-anchor="middle">→ die UMSETZUNG</text>
+<text x="320" y="228" font-size="14" fill="#fff" text-anchor="middle">Planung · Steuerung · Kontrolle</text>
+</svg>
+++++
 
 * *BWL* stellt den Rahmen und die Ziele → das *WAS*
 * *Organisation* schafft die notwendige Struktur → das *WIE*
@@ -119,7 +130,17 @@ Je größer, bedeutender und intensiver, desto mehr eigene Struktur (Organisatio
 
 == Projektklassifikation
 
-image::klassifikation.svg["Projektarten nach Auftraggeber, Zielen und Häufigkeit",width=640]
+++++
+<svg style="width:100%;max-width:640px;height:auto;display:block;margin:1em 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Helvetica,Arial,sans-serif" font-size="15">
+<rect width="720" height="250" fill="#fff"/>
+<g stroke="#0a2540" stroke-width="2" fill="none"><path d="M360 60V85M120 85H600M120 85v25M360 85v25M600 85v25M120 150v20M60 170H180M60 170v20M180 170v20M360 150v20M300 170H420M300 170v20M420 170v20M600 150v20M540 170H660M540 170v20M660 170v20"/></g>
+<rect x="280" y="15" width="160" height="45" rx="10" fill="#0a2540"/><text x="360" y="44" fill="#fff" text-anchor="middle" font-weight="700">PROJEKTARTEN</text>
+<g fill="#8fd3ff" stroke="#0a2540" stroke-width="2"><rect x="30" y="110" width="180" height="40" rx="8"/><rect x="270" y="110" width="180" height="40" rx="8"/><rect x="510" y="110" width="180" height="40" rx="8"/></g>
+<g text-anchor="middle" font-weight="700" fill="#0a2540"><text x="120" y="135">nach Auftraggeber</text><text x="360" y="135">nach Zielen</text><text x="600" y="135">nach Häufigkeit</text></g>
+<g fill="#fff" stroke="#0a2540" stroke-width="2"><rect x="10" y="190" width="100" height="45" rx="8"/><rect x="130" y="190" width="100" height="45" rx="8"/><rect x="250" y="190" width="100" height="45" rx="8"/><rect x="370" y="190" width="100" height="45" rx="8"/><rect x="490" y="190" width="100" height="45" rx="8"/><rect x="610" y="190" width="100" height="45" rx="8"/></g>
+<g text-anchor="middle" fill="#0a2540" font-size="13"><text x="60" y="217">intern</text><text x="180" y="217">extern</text><text x="300" y="209">sachziel-</text><text x="300" y="226">orientiert</text><text x="420" y="209">prozess-</text><text x="420" y="226">orientiert</text><text x="540" y="217">repetitiv</text><text x="660" y="209">nicht</text><text x="660" y="226">repetitiv</text></g>
+</svg>
+++++
 
 === Nach dem Auftraggeber
 
@@ -159,7 +180,20 @@ TIP: Bei „Ordne ein und begründe“ immer: *Fachwort hinschreiben + ein Satz 
 
 === Die Vier-Felder-Matrix
 
-image::matrix.svg[Vier-Felder-Matrix: soziale Komplexität gegen Art der Aufgabenstellung,width=560]
+++++
+<svg style="width:100%;max-width:560px;height:auto;display:block;margin:1em 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica,Arial,sans-serif">
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a2540"/></marker></defs>
+<path d="M110 360V30M110 360H620" stroke="#0a2540" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="125" y="45" width="230" height="145" rx="12" fill="#fdba8c" stroke="#0a2540" stroke-width="2"/>
+<rect x="365" y="45" width="230" height="145" rx="12" fill="#ff5c8a" stroke="#0a2540" stroke-width="2"/>
+<rect x="125" y="200" width="230" height="145" rx="12" fill="#fde68a" stroke="#0a2540" stroke-width="2"/>
+<rect x="365" y="200" width="230" height="145" rx="12" fill="#fdba8c" stroke="#0a2540" stroke-width="2"/>
+<g font-size="18" font-weight="700" text-anchor="middle" fill="#0a2540"><text x="240" y="112">Komplexe</text><text x="240" y="135">Standardprojekte</text><text x="480" y="123" fill="#fff">Pionierprojekte 🔥</text><text x="240" y="278">Routineprojekte</text><text x="480" y="278">Potenzialprojekte</text></g>
+<g font-size="14" fill="#0a2540"><text x="60" y="122" text-anchor="middle">hoch</text><text x="60" y="278" text-anchor="middle">gering</text><text x="240" y="382" text-anchor="middle">geschlossen</text><text x="480" y="382" text-anchor="middle">offen</text>
+<text x="120" y="22" font-weight="700">soziale Komplexität ↑</text><text x="620" y="408" text-anchor="end" font-weight="700">Art der Aufgabenstellung →</text></g>
+</svg>
+++++
 
 * *x-Achse:* Art der Aufgabenstellung → *geschlossen* (Ziel und Lösungsweg klar) / *offen* (mehrere Lösungswege)
 * *y-Achse:* soziale Komplexität → *gering* (eine Gruppe) / *hoch* (Zusammenarbeit über Gruppen hinweg)
@@ -303,7 +337,17 @@ Am Ende planen alle gemeinsam: *kühn und machbar zugleich*, offen für Verände
 
 === Wasserfallmodell
 
-image::wasserfall.svg["Wasserfallmodell: Analyse, Design, Implementierung, Test, Inbetriebnahme",width=600]
+++++
+<svg style="width:100%;max-width:600px;height:auto;display:block;margin:1em 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Helvetica,Arial,sans-serif">
+<rect width="700" height="330" fill="#fff"/>
+<defs><marker id="wf" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker></defs>
+<g fill="#8fd3ff" stroke="#0a2540" stroke-width="2"><rect x="10" y="10" width="150" height="46" rx="8"/><rect x="140" y="70" width="150" height="46" rx="8"/><rect x="270" y="130" width="170" height="46" rx="8"/><rect x="420" y="190" width="120" height="46" rx="8"/><rect x="520" y="250" width="170" height="46" rx="8"/></g>
+<g font-size="17" font-weight="700" fill="#0a2540" text-anchor="middle"><text x="85" y="39">Analyse</text><text x="215" y="99">Design</text><text x="355" y="159">Implementierung</text><text x="480" y="219">Test</text><text x="605" y="279">Inbetriebnahme</text></g>
+<g stroke="#1d4ed8" stroke-width="2.5" fill="none" marker-end="url(#wf)"><path d="M160 33H190V66"/><path d="M290 93H330V126"/><path d="M440 153H470V186"/><path d="M540 213H580V246"/></g>
+<text x="20" y="300" font-size="15" fill="#0a2540">Merksatz: <tspan font-weight="700">A</tspan>lle <tspan font-weight="700">D</tspan>ürfen <tspan font-weight="700">I</tspan>mmer <tspan font-weight="700">T</tspan>ee <tspan font-weight="700">I</tspan>nhalieren</text>
+<text x="20" y="322" font-size="13" fill="#555">Royce 1970 (TRW) · streng nacheinander, kein Rücksprung</text>
+</svg>
+++++
 
 * *1970: Dr. Winston W. Royce* beschreibt es erstmals formal (Firma *TRW*).
 * *Ironie:* Royce *warnte* vor der strikt sequenziellen Anwendung und schlug Feedback-Schleifen vor. Den Namen „Wasserfallmodell“ gaben andere erst *1976*.

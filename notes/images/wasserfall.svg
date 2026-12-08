@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Helvetica,Arial,sans-serif">
-<rect width="700" height="330" fill="#fff"/>
-<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker></defs>
-<g fill="#8fd3ff" stroke="#0a2540" stroke-width="2"><rect x="10" y="10" width="150" height="46" rx="8"/><rect x="140" y="70" width="150" height="46" rx="8"/><rect x="270" y="130" width="170" height="46" rx="8"/><rect x="420" y="190" width="120" height="46" rx="8"/><rect x="520" y="250" width="170" height="46" rx="8"/></g>
-<g font-size="17" font-weight="700" fill="#0a2540" text-anchor="middle"><text x="85" y="39">Analyse</text><text x="215" y="99">Design</text><text x="355" y="159">Implementierung</text><text x="480" y="219">Test</text><text x="605" y="279">Inbetriebnahme</text></g>
-<g stroke="#1d4ed8" stroke-width="2.5" fill="none" marker-end="url(#a)"><path d="M160 33H190V66"/><path d="M290 93H330V126"/><path d="M440 153H470V186"/><path d="M540 213H580V246"/></g>
-<text x="20" y="300" font-size="15" fill="#0a2540">Merksatz: <tspan font-weight="700">A</tspan>lle <tspan font-weight="700">D</tspan>ürfen <tspan font-weight="700">I</tspan>mmer <tspan font-weight="700">T</tspan>ee <tspan font-weight="700">I</tspan>nhalieren</text>
-<text x="20" y="322" font-size="13" fill="#555">Royce 1970 (TRW) · streng nacheinander, kein Rücksprung</text>
-</svg>
