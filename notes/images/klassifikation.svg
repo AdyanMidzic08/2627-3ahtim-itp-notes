@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Helvetica,Arial,sans-serif" font-size="15">
+<rect width="720" height="250" fill="#fff"/>
+<g stroke="#0a2540" stroke-width="2" fill="none"><path d="M360 60V85M120 85H600M120 85v25M360 85v25M600 85v25M120 150v20M60 170H180M60 170v20M180 170v20M360 150v20M300 170H420M300 170v20M420 170v20M600 150v20M540 170H660M540 170v20M660 170v20"/></g>
+<rect x="280" y="15" width="160" height="45" rx="10" fill="#0a2540"/><text x="360" y="44" fill="#fff" text-anchor="middle" font-weight="700">PROJEKTARTEN</text>
+<g fill="#8fd3ff" stroke="#0a2540" stroke-width="2"><rect x="30" y="110" width="180" height="40" rx="8"/><rect x="270" y="110" width="180" height="40" rx="8"/><rect x="510" y="110" width="180" height="40" rx="8"/></g>
+<g text-anchor="middle" font-weight="700" fill="#0a2540"><text x="120" y="135">nach Auftraggeber</text><text x="360" y="135">nach Zielen</text><text x="600" y="135">nach Häufigkeit</text></g>
+<g fill="#fff" stroke="#0a2540" stroke-width="2"><rect x="10" y="190" width="100" height="45" rx="8"/><rect x="130" y="190" width="100" height="45" rx="8"/><rect x="250" y="190" width="100" height="45" rx="8"/><rect x="370" y="190" width="100" height="45" rx="8"/><rect x="490" y="190" width="100" height="45" rx="8"/><rect x="610" y="190" width="100" height="45" rx="8"/></g>
+<g text-anchor="middle" fill="#0a2540" font-size="13"><text x="60" y="217">intern</text><text x="180" y="217">extern</text><text x="300" y="209">sachziel-</text><text x="300" y="226">orientiert</text><text x="420" y="209">prozess-</text><text x="420" y="226">orientiert</text><text x="540" y="217">repetitiv</text><text x="660" y="209">nicht</text><text x="660" y="226">repetitiv</text></g>
+</svg>

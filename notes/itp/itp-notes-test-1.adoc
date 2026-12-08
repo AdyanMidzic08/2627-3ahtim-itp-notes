@@ -1,58 +1,364 @@
-= Itp 1-Test notes (German)
+= ITP 1. Test – Lernunterlage Projektmanagement
 :toc: left
 :toclevels: 2
-:imagesdir: images
+:imagesdir: ../images
+
+Alles für den Test: Projektgrundlagen, Klassifikation, Geschichte, Projekterfolg, Vorgehensmodelle und Kreativitätstechniken.
+Ganz unten gibt es einen Selbsttest mit Lösungen.
+
+== Grundlagen: BWL, Organisation, Projektmanagement
+
+image::bwl-org-pm.svg["BWL enthält Organisation, Organisation enthält Projektmanagement",width=560]
+
+* *BWL* stellt den Rahmen und die Ziele → das *WAS*
+* *Organisation* schafft die notwendige Struktur → das *WIE*
+* *Projektmanagement* ist die spezielle Methode zur Umsetzung komplexer Aufgaben → die *UMSETZUNG*
+* Alle drei wollen Unternehmensziele *effizient und effektiv* erreichen und sind ineinander verschachtelt.
+
+*Projektmanagement* ist eine Disziplin, die sich mit der *systematischen Planung, Steuerung und Kontrolle* von Projekten beschäftigt.
 
 == Was ist ein Projekt?
 
-=== 01.Kernmerkmale
+=== Definition
 
-* Inhaltliches Ziel 
-    ** Ist das Ziel erreicht? -> Projekt zu Ende
+*Emoji-Rätsel:* 1️⃣ einmalig + ⏳ zeitlich befristet + 🎯 spezifisches Ziel + 👥💶 begrenzte Ressourcen
 
-* Zeitliches Ziel
-    ** Befristet, keine Daueraufgabe wie bei einem RoutineProjekt
-    Anfang und Ende stehen fest.
+> Ein Projekt ist ein *einmaliges, zeitlich befristetes Vorhaben*, das ein *spezifisches Ziel* verfolgt und mit *begrenzten Ressourcen* (Zeit, Budget, Personal) umgesetzt wird.
 
-* Neuartigkeit
-    ** Programmiersprachen oder Technologien sind unbekannt ->
-    entstehen Schwierigkeiten etwas zu verstehen oder zu lernen
-    
-* Beschraenkte ressourcen
-    ** Wie viel Geld, Mitarbeiter oder Zeit hat man für dieses Projekt?
+.Projekt nach *DIN 69901*
+****
+Ein Projekt ist ein einmaliges Vorhaben: Die *Gesamtheit* seiner Bedingungen kommt in dieser Form kein zweites Mal vor.
+Dazu gehören eine festgelegte Zielvorgabe, zeitliche, finanzielle und personelle Grenzen, die Abgrenzung gegenüber anderen Vorhaben und eine eigene, nur für dieses Vorhaben eingerichtete Organisation.
+****
 
-* Komplexitaet
-    ** Viele Teilaufgaben hängen davon ab kommt drauf an ob genug Mitarbeiter mitmachen
+IMPORTANT: Das Schlüsselwort ist *Gesamtheit*: Ein einzelnes Merkmal macht noch kein Projekt. Norm: *DIN 69901*.
 
-=== 02.Projekt vs RoutineAufgabe
+=== 01. Die 5 Kernmerkmale
 
+[cols="1,3,2",options="header"]
 |===
-| Kriterium | Projekt | RoutineAufgabe
-| Ziel  |  Einmalig legt man fest, endet wenn es erreicht ist | Wiederholt sich in jedem Durchlauf 
-| Dauer |  Befristet hat eine bestimmte Zeitspanne für dieses Projekt | Dauerhaft kein Enddatum 
-| Neuartigkeit | Teile unbekannt, müssen erarbeitet werden | Ablauf ist eingespielt & Dokumentiert
-| ressourcen | man schaut das man so wenig Ressourcen wie möglich verwendent | Laufen im normalen Betrieb
-| Organisation | Eigenes Team mit verschiedene Rollen | Bestehende Zuständigkeit 
-| Risiko | Höher kann scheiter | Gering gut vorhersehbar
+| Merkmal | Bedeutung | Beispiel
+| Inhaltliches Ziel | Ausgangszustand und definiertes Ziel. Ist das Ziel erreicht → Projekt zu Ende (nicht vorher, nicht später). | „Am Tag der offenen Tür läuft die Anmeldung online.“
+| Zeitliches Ziel | Befristet, keine Daueraufgabe. Anfang und Ende stehen zu Beginn fest und werden geplant. | Start 15. September, Abgabe 20. Juni
+| Neuartigkeit | Man kann sich nicht vollständig auf Bekanntes stützen (z. B. unbekannte Technologien). Daraus entsteht das Risiko und die Lernplanung. | Webseiten schon gebaut, Schnittstelle zu WebUntis noch nie
+| Beschränkte Ressourcen | Zeit, Personen, Geld und Geräte sind begrenzt und vorher festgelegt. Wer mehr braucht, muss es begründen und neu verhandeln. | 4 Personen, 6 Wochenstunden, ein Raspberry Pi, 80 € Budget
+| Komplexität | Viele Teilaufgaben, die voneinander abhängen. Wächst mit der Anzahl der beteiligten Personen und Gruppen. | Das Frontend lässt sich erst testen, wenn die API steht.
 |===
 
-=== 03.Die 5 Risikoarten
-* Technisches Realisierungsrisiko
-    ** geht es überhaupt zum bauen
-* Zeitliches Risiko
-    ** geht es sich überhaupt mit diesem Termin aus?
-* Aufwands Risiko
-    ** Kostet es vielleicht mehr Arbeit als gedacht?
-* Zielsetzungsrisiko
-    ** War das Ziel überhaupt richtig gesetzt?
-* Verwertbarkeitsrisiko
-    ** Wird dieses Projekt überhaupt genutzt in Zukunft
+*Und was folgt daraus?* 5 Merkmale → *höheres Risiko* → deshalb braucht es *Projektmanagement* (Projektphasen, Rollen, eigene Organisation).
 
-=== 04. Einordnungsgrößen (Art des Projekts?)
-* Bedeutung -> Wie stark wirkt erfolg/Misserfolg?
-* Umfang -> Anzahl Aufgaben,Personen,Mittel
-* Anzahl der Projekte -> Einzel oder Regelfall?
-* Kontinuität -> Durchgehend oder zeitweise?
-* Intensität -> Vollzeit oder nebenher?
+=== 02. Projekt vs. Routineaufgabe
 
+Der Unterschied liegt *nicht in der Größe, sondern in der Einmaligkeit*.
 
+[cols="1,2,2",options="header"]
+|===
+| Kriterium | Projekt | Routineaufgabe
+| Ziel | Einmalig festgelegt, endet, wenn es erreicht ist | Wiederholt sich in jedem Durchlauf
+| Dauer | Befristet, mit geplantem Anfang und Ende | Dauerhaft, kein Enddatum
+| Neuartigkeit | Teile unbekannt, müssen erarbeitet werden | Ablauf ist eingespielt und dokumentiert
+| Ressourcen | Eigens zugeteilt, begrenzt, vorher kalkuliert | Laufen im normalen Betrieb mit
+| Organisation | Eigenes Team mit eigenen Rollen für diese eine Aufgabe | Bestehende Zuständigkeit, keine neue Struktur
+| Risiko | Höher, das Vorhaben kann scheitern | Gering und gut kalkulierbar
+|===
+
+.Ist das ein Projekt? (Beispiele aus dem Unterricht)
+[cols="3,1,3",options="header"]
+|===
+| Vorhaben | Ergebnis | Warum
+| Wöchentliche SEW-Hausübung programmieren | ❌ Nein | Kommt jede Woche wieder. Eine Abgabefrist allein macht noch kein Projekt.
+| Team entwickelt bis Juni eine App für einen Linzer Sportverein | ✅ Ja | Einmalig, fixer Termin, klares Ziel, begrenzte Ressourcen
+| Jeden Tag Instagram-Stories für die Schule posten | ❌ Nein | Routinearbeit ohne Enddatum = Tagesgeschäft
+| Maturaball des Jahrgangs organisieren | ✅ Ja | Einmal, fixes Datum, klares Ziel, begrenztes Budget und Team
+| Jeden Morgen mit dem Bus zur HTL fahren | ❌ Nein | Wiederholt sich täglich, kein einmaliges Ergebnis
+| Schulwebsite bis zum Tag der offenen Tür neu gestalten | ✅ Ja | Einmaliger Relaunch mit Deadline und messbarem Ziel
+| IT-Abteilung behebt laufend Drucker- und WLAN-Probleme | ❌ Nein | Wiederkehrender Support = Betrieb bzw. Wartung
+| Für die Mathe-Schularbeit lernen | 🤔 Grenzfall | Ziel und Termin da, aber wiederholt sich jedes Semester. Mit Lerngruppe, Lernplan und Meilensteinen könnte es ein Projekt werden.
+| Schulserver auf neue Hardware umziehen | 🤔 Grenzfall | Einmalig und befristet, aber der Ablauf ist bekannt. Lohnt sich als Projekt erst bei vielen Beteiligten.
+| Schulwebsite jeden Monat aktualisieren | ❌ Nein | Gleiches Ziel, gleicher Ablauf, kein Ende
+|===
+
+=== 03. Die 5 Risikoarten
+
+[cols="2,2,3",options="header"]
+|===
+| Risiko | Frage dahinter | Beispiel
+| Technisches Realisierungsrisiko | Lässt es sich überhaupt bauen? | Die Bilderkennung läuft am Raspberry Pi zu langsam.
+| Zeitrisiko | Wird es rechtzeitig fertig? | Zwei Wochen Praktikum fallen mitten in die heiße Phase.
+| Aufwandsrisiko | Kostet es mehr Arbeit oder Geld als geplant? | Der Sensor kostet das Dreifache des Budgets.
+| Zielsetzungsrisiko | War das Ziel richtig gesetzt? | Am Ende steht eine App, die niemand braucht.
+| Verwertbarkeitsrisiko | Wird das Ergebnis am Ende genutzt (darf es genutzt werden)? | Die Direktion gibt die Schnittstelle nicht frei.
+|===
+
+TIP: Merksatz *T – Z – A – Z – V*: „**T**ante **Z**enzi **A**ß **Z**wei **V**anillekipferl“. +
+Achtung: App, die *niemand braucht* = Zielsetzung. Ergebnis gut, aber *nicht freigegeben* = Verwertbarkeit.
+
+=== 04. Einordnungsgrößen (welche Art von Projekt?)
+
+Die 5 Kernmerkmale beantworten, *OB* etwas ein Projekt ist. Die 5 Einordnungsgrößen beantworten, *WELCHE ART* von Projekt es ist.
+
+[cols="1,2,3",options="header"]
+|===
+| Größe | Frage | Beispiel
+| Bedeutung | Wie stark wirkt sich Erfolg oder Misserfolg auf das Ganze aus? | Ausfall der Anmelde-App trifft die ganze Schule
+| Umfang | Anzahl Aufgaben, Personen, Stellen, Mittel | 40 Stories, 4 Personen, 2 Lehrkräfte, 80 €
+| Anzahl der Projekte | Laufen ständig mehrere nebeneinander oder ist es die Ausnahme? | An der HTL in jeder Klasse eines → Regelfall
+| Kontinuität | Durchgehend oder nur zeitweise? | Nur in den ITP-Stunden → zeitweise
+| Intensität | Wie stark beansprucht es die Beteiligten (Vollzeit oder nebenher)? | 6 von 35 Wochenstunden ≈ ein Sechstel
+|===
+
+Je größer, bedeutender und intensiver, desto mehr eigene Struktur (Organisationsform) braucht das Projekt.
+
+=== 05. Die häufigsten Irrtümer
+
+* *„Groß heißt Projekt.“* Der Umfang allein entscheidet nichts.
+* *„Das machen wir jedes Jahr so.“* Dann fehlt die Neuartigkeit.
+* *Kein Enddatum.* Dann ist es eine Daueraufgabe.
+* *„Bei uns gibt es keine Risiken.“* Risiken gehören zu jedem Projekt. Sie werden benannt und behandelt.
+* *„Die App soll gut werden.“* Nicht überprüfbar, also kein brauchbares Ziel. Ohne prüfbares Ziel weiß niemand, wann ihr fertig seid. Besser: „Bis 20. Juni kann man in der App per Kreditkarte bezahlen.“
+
+== Projektklassifikation
+
+image::klassifikation.svg["Projektarten nach Auftraggeber, Zielen und Häufigkeit",width=640]
+
+=== Nach dem Auftraggeber
+
+* *Intern:* Auftraggeber ist die eigene Leitung, das Projekt verbessert die eigene Organisation. Externe Partner dürfen helfen, der Auftrag bleibt intern. _Beispiel: Anmelde-App für die eigene Schule._
+* *Extern:* Für einen Kunden. Der gibt die Ziele vor und erhält ein Produkt oder eine Leistung. _Beispiel: Website für den Sportverein im Ort._
+
+=== Nach den Zielen
+
+* *Sachzielorientiert:* Am Ende steht ein *Produkt*, das man herzeigen und übergeben kann. _Beispiel: schadstoffarmer Motor, eure fertige App._
+* *Prozessorientiert:* Gestaltung oder Koordination von *Abläufen*. Das Ergebnis ist ein Verfahren, kein Gegenstand. _Beispiel: Qualitätssicherungskonzept, neuer Ablauf für die Geräteausleihe._
+
+=== Nach der Häufigkeit
+
+* *Repetitiv:* Veränderte Aufgaben, aber *ähnliche Grundstruktur*, kommt öfter vor. Man lernt vom letzten Mal. _Beispiel: Reife- und Diplomprüfung, Schulball._
+* *Nicht repetitiv:* Einmalig, ohne Vorlage. Erfahrungswerte fehlen, die Schätzung ist schwieriger und das Risiko höher. _Beispiel: Umstieg auf ein neues Verwaltungssystem._
+
+IMPORTANT: Die drei Einteilungen *schließen einander nicht aus*. Jedes Projekt wird in *allen drei gleichzeitig* eingeordnet (z. B. extern + prozessorientiert + nicht repetitiv geht). Antworten mit „immer“ sind meistens eine Falle.
+
+=== Euer Jahresprojekt eingeordnet
+
+[cols="1,1,3",options="header"]
+|===
+| Frage | Antwort | Warum
+| Auftraggeber | *intern* | Auftraggeberin ist die Schule selbst, keine fremde Firma.
+| Ziele | *sachzielorientiert* | Am Ende steht ein Produkt, das übergeben und benutzt wird.
+| Häufigkeit | *kommt darauf an* | Für euch einmalig, für die Schule repetitiv (jedes Jahr nach demselben Muster).
+|===
+
+TIP: Bei „Ordne ein und begründe“ immer: *Fachwort hinschreiben + ein Satz mit „weil …“*.
+
+=== Was die Einordnung praktisch ändert
+
+* *Wer nimmt ab?* Externes Projekt → schriftliche Leistungsbeschreibung und eine benannte Person, die abnimmt.
+* *Woran messt ihr?* Produkt kann man herzeigen. Bei einem Ablauf braucht es einen Nachweis, dass er im Alltag funktioniert.
+* *Wie gut schätzt ihr?* Nicht repetitiv → Puffer einplanen, offene Technikfragen vorab klären.
+* *Multiprojektmanagement:* Mehrere Projekte laufen gleichzeitig und konkurrieren um dieselben Mittel (Personen, Räume, Geräte, Zeit). Bei euch: 8 Gruppen teilen sich 2 Lehrkräfte, einen Raum und Blockstunden → feste Review-Termine.
+
+=== Die Vier-Felder-Matrix
+
+image::matrix.svg[Vier-Felder-Matrix: soziale Komplexität gegen Art der Aufgabenstellung,width=560]
+
+* *x-Achse:* Art der Aufgabenstellung → *geschlossen* (Ziel und Lösungsweg klar) / *offen* (mehrere Lösungswege)
+* *y-Achse:* soziale Komplexität → *gering* (eine Gruppe) / *hoch* (Zusammenarbeit über Gruppen hinweg)
+* Nach rechts oben steigen *Chance und Risiko gemeinsam*.
+
+[cols="1,1,3",options="header"]
+|===
+| Feld | Lage | Beschreibung
+| Routineprojekte | geschlossen + gering | Erfahrung vorhanden, Ziel und Weg klar, wenige Beteiligte, geringes Risiko
+| Komplexe Standardprojekte | geschlossen + hoch | Ziel, Phasen, Methoden vorgegeben, aber Team und Stakeholder aus sehr unterschiedlichen Bereichen. Der Aufwand steckt in der Abstimmung.
+| Potenzialprojekte | offen + gering | Lösungsweg kaum vorgegeben, Ziel manchmal unscharf. Chance auf Innovation, Team bleibt überschaubar.
+| Pionierprojekte | offen + hoch | Höchste Innovationschance und höchste Gefahr zu scheitern
+|===
+
+*Typische Missverständnisse:*
+
+* Die Einordnung ist *keine Bewertung*. Ein Routineprojekt ist nicht weniger wert.
+* „Pionierprojekt“ ist kein Ziel. Wer wählen kann, wählt das *tragbare Risiko*.
+* Interne Projekte sind nicht automatisch einfacher, oft reden mehr Leute mit.
+* Repetitiv heißt nicht „jedes Mal gleich“, nur die *Grundstruktur* bleibt.
+
+== Projektphasen
+
+*Projektinitiierung → Projektplanung → Projektdurchführung → Projektsteuerung/Controlling → Projektabschluss*
+
+* Erst der Auftrag (Initiierung), dann die Planung, dann die Umsetzung. Man kann nichts planen, das noch nicht beauftragt ist.
+* Merksatz: „**I**ch **P**lane **D**en **S**uper-**A**bschluss“
+
+NOTE: Diese Phasen kamen in einer Übungsfrage vor, stehen aber nicht in den Folien. Im Buch nachprüfen.
+
+== Projektantrag
+
+[cols="1,3",options="header"]
+|===
+| Feld | Inhalt
+| Projektbezeichnung, Auftraggeber | Alle SYP- bzw. ITP-Professoren und eventuell externe Partner
+| Projekthintergrund / Motivation | Warum gibt es das Projekt?
+| Projektziele mit Meilensteinen | Was wird bis wann erreicht?
+| Programmieranteil | Programmiersprache und eventuell Technologie
+| Projektorganisation | Projektleiter mit Kommunikationsdaten (E-Mail, Handy), Team
+| Sinn / Zweck / USP | *Wozu* soll das Endergebnis dienen?
+| Kunde / Beteiligte | *Für wen* tun wir das?
+| Endergebnis | *Welches* Ergebnis soll bis … erreicht werden?
+| Kriterien | *Woran* kann das Ergebnis gemessen werden?
+|===
+
+Unterschreiben lassen, als PDF mit dem Namen `Klasse_Projektname_Antrag` an die beteiligten Professoren schicken.
+
+== Geschichte der BWL und des Projektmanagements
+
+=== Wegbereiter der BWL (Ende 19. / Anfang 20. Jh.)
+
+[cols="1,1,3",options="header"]
+|===
+| Person | Wo | Bekannt für
+| Frederick W. Taylor | Harvard | Wissenschaftliches Management (Taylorismus): Arbeitsabläufe optimieren, Produktivität steigern
+| Henri Fayol | Paris | Klassische Management-Funktionen: Planung, Organisation, Führung, Koordination, Kontrolle
+| Eugen Schmalenbach | Uni Leipzig | Pionier der wissenschaftlichen BWL in Deutschland, modernes Rechnungswesen. „Wiege der BWL“: Handelshochschule Leipzig 1898
+| Erich Gutenberg (nach 1945) | Uni Köln | Begründer der modernen BWL, „Grundlagen der BWL“ ab 1951, Gutenberg-Produktionsfunktion (Input/Output)
+| Peter Drucker (1909–2005) | NYU, Claremont | „Vater des modernen Managements“, Management by Objectives
+|===
+
+=== BWL und VWL
+
+[cols="1,2,2",options="header"]
+|===
+| | 🐸 BWL | 🦅 VWL
+| Fokus | Der *einzelne Betrieb* (Froschperspektive) | Die *Gesamtwirtschaft* (Vogelperspektive)
+| Ziel | Interne Prozesse optimieren (Kosten, Marketing, Personal) | Inflation, Arbeitslosigkeit, Wachstum untersuchen
+| Gemeinsam 2+| Das *ökonomische Prinzip*: optimaler Einsatz knapper Güter
+|===
+
+Einordnung: Wissenschaften → nichtmetaphysisch → Real-/Erfahrungswissenschaften → Sozialwissenschaften → Wirtschaftswissenschaften → VWL und BWL.
+
+=== Entwicklung des Projektmanagements
+
+* *Antike:* Pyramiden, Chinesische Mauer, römische Aquädukte. *Mittelalter:* Kathedralen wie Notre-Dame.
+* *Modernes PM* erst *Mitte des 20. Jahrhunderts*: Manhattan-Projekt (Atombombe), Wettlauf ins All (Apollo).
+
+[cols="1,1,3",options="header"]
+|===
+| Jahr | Methode | Herkunft
+| 1910–15 | Gantt-Diagramm | Henry Gantt, früher Assistent von Taylor
+| 1956 | Critical Path Method (CPM) | DuPont + Remington Rand
+| 1958 | PERT | US Navy + Booz Allen Hamilton (Polaris-Raketenprojekt)
+|===
+
+* *Berufsverbände:* PMI (Project Management Institute), IPMA (International Project Management Association)
+* *Standards:* PMBOK (Project Management Body of Knowledge), PRINCE2 (*PR*ojects *IN* *C*ontrolled *E*nvironments)
+* *HTL-Abschluss:* NQR-Niveau 5 (= EQR 5), Ingenieur-Titel auf Ansuchen, Unternehmerprüfung entfällt, Studienzugang, EU-Anerkennung
+
+=== Zahlen zum Scheitern
+
+* *Standish Group:* 31 % voll erfolgreich, 50 % Deadline/Budget überschritten, 19 % abgebrochen
+* *Gartner 2024:* ≥ 30 % der KI-Projekte werden bis Ende 2025 eingestellt
+* *MIT 2025:* 95 % der generativen KI-Projekte in Unternehmen scheitern
+
+== Projekterfolg
+
+=== Peopleware (Tom DeMarco & Timothy Lister)
+
+Die größten Probleme bei Softwareprojekten sind *nicht technisch*, sondern liegen in *Soziologie und Psychologie*. Wichtigster Erfolgsfaktor: das *Humankapital*, also die Menschen im Team.
+
+=== Das Märchen vom Projektmanagement (DeMarco)
+
+[cols="1,2,2",options="header"]
+|===
+| Baumeister | Fehler | Moral: bewahrt das Team davor, …
+| 📏 Zauderer | Plant und plant, verbraucht das Gold für Pläne und Normen | … Dummheiten zu begehen
+| ⛏️ Mutiger | Baut sofort los, das Atrium stürzt ein | … stehen zu bleiben
+| 🧩 Agiler | Legt sich nicht fest, Bausteine passen nicht zusammen | … unbeweglich zu werden
+| 🦉 Weiser | Weiß viel, tut wenig | bringt Erfahrung ein, schlichtet und vereint
+|===
+
+Am Ende planen alle gemeinsam: *kühn und machbar zugleich*, offen für Veränderung und trotzdem stabil.
+
+=== CHAOS-Report: drei Stellschrauben
+
+[cols="1,3,1",options="header"]
+|===
+| Faktor | Bedeutung | Erfolg
+| 🌟 Good Sponsor | Die Seele des Projekts: Auftraggeber:in sagt, was sie will, entscheidet und nimmt ab | 67 % (18 % bei Unklarheit)
+| 👥 Good Team | Das Arbeitspferd, kleine Teams. Am zweitleichtesten zu verbessern | 66 % (1 % bei Problemen)
+| 🏢 Good Place | Die Organisation rundherum. *Am schwersten* zu verbessern | 50 % (23 % bei Strukturproblemen)
+|===
+
+== Vorgehensmodelle
+
+*Vorgehensmodelle* sind *systematische Leitfäden*, die ein Projekt in *Phasen, Aufgaben und Verantwortlichkeiten* teilen. Sie sind die Blaupause von der Idee bis zum Abschluss und erhöhen die Erfolgswahrscheinlichkeit (besonders in der Softwareentwicklung).
+
+=== Vorgehensmodell vs. PM-Methode
+
+* 🛣️ *Vorgehensmodell = der Weg:* „Wir gehen von A nach B, dann nach C.“ → gibt die Struktur vor
+* 🚗 *PM-Methode = das Fahrzeug und die konkreten Schritte:* „Mit dem Auto, 100 km/h, den Schildern nach.“ → praktische Umsetzung
+* Kombination: Wasserfall als Weg, Scrum-Techniken innerhalb der Phasen. *Scrum* ist eine *Methode*, die auf einem *iterativen Vorgehensmodell* basiert.
+
+=== Übersicht
+
+* *Klassisch (ab ca. 1970):* Wasserfall, V-Modell, Spiralmodell. Oft linear und starr, Annahme: alle Anforderungen sind zu Beginn bekannt.
+* *Agiles Manifest* (Jahrtausendwende) → *agil:* XP (Extreme Programming), Scrum, Kanban, FDD
+
+=== Wasserfallmodell
+
+image::wasserfall.svg["Wasserfallmodell: Analyse, Design, Implementierung, Test, Inbetriebnahme",width=600]
+
+* *1970: Dr. Winston W. Royce* beschreibt es erstmals formal (Firma *TRW*).
+* *Ironie:* Royce *warnte* vor der strikt sequenziellen Anwendung und schlug Feedback-Schleifen vor. Den Namen „Wasserfallmodell“ gaben andere erst *1976*.
+
+=== Klassische Modelle im Vergleich
+
+[cols="1,2,2,2",options="header"]
+|===
+| | 🌊 Wasserfall | ✔️ V-Modell | 🌀 Spiralmodell
+| Ablauf | Streng sequenziell | Sequenziell mit parallelen Testphasen (links Entwicklung, rechts Test) | Iterativ, zyklisch, jeder Zyklus beginnt mit Risikoanalyse
+| Fokus | Planmäßigkeit | Qualitätssicherung und Testen | Risikomanagement
+| Flexibilität | Gering | Gering | Hoch
+| Anwendung | Kleine, stabile Projekte | Hoher Qualitätsbedarf | Komplexe, risikoreiche Großprojekte
+| Vorteile | Klare Struktur, gute Dokumentation | Fehler werden früh erkannt | Flexibel, starker Risikofokus
+| Nachteile | Unflexibel, Fehler erst am Ende → teuer | Immer noch starr, Produkt erst sehr spät | Komplex, teuer, braucht erfahrenes PM
+|===
+
+== Kreativitätstechniken
+
+[cols="1,3,2,2",options="header"]
+|===
+| Technik | Ablauf / Kern | Vorteile | Nachteile
+| *Brainstorming* (Alex F. Osborn, 1939) | Vorbereitung → Ideenfindung → Ordnung → Bewertung. Regeln: Urteile aufschieben, verrückte Ideen ermutigen, auf Ideen anderer aufbauen, Menge vor Qualität, eine Unterhaltung nach der anderen, Schlagzeilen-Prinzip | Schnell viele Ideen, gegenseitige Inspiration, verschiedene Perspektiven | Produktionsblockade, Schüchterne kommen nicht zu Wort, Bewertungsangst, frühe Beeinflussung
+| *6-3-5 (Brainwriting)* | 6 Personen schreiben je 3 Ideen in 5 Minuten, Zettel weitergeben, 5-mal wiederholen → bis zu 108 Ideen | Gut für ruhige Personen, schriftlich dokumentiert, kein Chaos | Zeitdruck/Stress, Wiederholungen, keine Rückfragen
+| *Walt-Disney-Methode* | Träumer (Ideen ohne Grenzen) → Realist (Machbarkeit, Umsetzung planen) → Kritiker (Risiken, Schwächen) → beste Idee wählen | Verbindet Fantasie, Planung und Kritik | Rollen müssen klar getrennt werden, Kritik erst in der Kritiker-Phase
+| *Design Thinking* (human centered) | Clarify (verstehen) → Ideate (Ideen) → Develop (Prototypen) → Implement (umsetzen), iterativ. „Probieren geht über Studieren“, „Ja, und“ statt „Ja, aber“ | Nutzerfokus, frühe Prototypen finden Fehler günstig | Wiederholungen kosten Zeit, Nutzer müssen erreichbar sein, schwer planbar
+| *Synektik* | Lösung für ein *ähnliches* Problem (Analogie) finden und auf das Original übertragen. 7–10 Personen, verschiedene Fachrichtungen, *Qualität statt Quantität* | Ungewöhnliche Ideen, neue Perspektiven | Braucht Zeit, ungewohnt, keine Erfolgsgarantie
+| *Bionik* | Natur als Vorbild: Problemdefinition → biologische Suche → Abstraktion → Transfer & Umsetzung | Über Millionen Jahre optimierte Lösungen | Braucht biologisches Wissen
+| *Mindmap* | Thema in die Mitte (Querformat) → Hauptäste (1 Schlüsselwort) → Nebenäste → Verbindungen → überarbeiten. 2–4 Farben | Zusammenhänge auf einen Blick, gut zum Merken | Bei vielen Inhalten unübersichtlich, Prioritäten schlecht darstellbar
+|===
+
+== Selbsttest
+
+. Nenne die 5 Kernmerkmale eines Projekts.
+. Nach welcher Norm ist ein Projekt definiert und welches Wort ist entscheidend?
+. „Die Direktion gibt die Schnittstelle nicht frei.“ Welche Risikoart?
+. Nenne die 3 Einteilungen der Projektklassifikation mit je beiden Möglichkeiten.
+. Kann ein Projekt extern, prozessorientiert und nicht repetitiv sein?
+. Wie heißen die Achsen der Vier-Felder-Matrix? Welches Feld ist „geschlossen + hoch“?
+. Vorgehensmodell vs. PM-Methode?
+. Die 5 Phasen des Wasserfallmodells?
+. Was ist das Ironische am Wasserfallmodell?
+. Welche Technik setzt auf Qualität statt Quantität?
+
+.Lösungen
+[%collapsible]
+====
+. Inhaltliches Ziel, zeitliches Ziel, Neuartigkeit, beschränkte Ressourcen, Komplexität
+. DIN 69901, „Gesamtheit“
+. Verwertbarkeitsrisiko
+. Auftraggeber (intern/extern), Ziele (sachzielorientiert/prozessorientiert), Häufigkeit (repetitiv/nicht repetitiv)
+. Ja, die Einteilungen schließen einander nicht aus.
+. Art der Aufgabenstellung (geschlossen/offen) und soziale Komplexität (gering/hoch). Komplexes Standardprojekt.
+. Vorgehensmodell = der Weg (Struktur), PM-Methode = das Fahrzeug (praktische Umsetzung)
+. Analyse → Design → Implementierung → Test → Inbetriebnahme
+. Royce (1970) warnte selbst vor dem strikt sequenziellen Vorgehen, den Namen gaben andere erst 1976.
+. Synektik
+====

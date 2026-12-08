@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica,Arial,sans-serif">
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a2540"/></marker></defs>
+<path d="M110 360V30M110 360H620" stroke="#0a2540" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="125" y="45" width="230" height="145" rx="12" fill="#fdba8c" stroke="#0a2540" stroke-width="2"/>
+<rect x="365" y="45" width="230" height="145" rx="12" fill="#ff5c8a" stroke="#0a2540" stroke-width="2"/>
+<rect x="125" y="200" width="230" height="145" rx="12" fill="#fde68a" stroke="#0a2540" stroke-width="2"/>
+<rect x="365" y="200" width="230" height="145" rx="12" fill="#fdba8c" stroke="#0a2540" stroke-width="2"/>
+<g font-size="18" font-weight="700" text-anchor="middle" fill="#0a2540"><text x="240" y="112">Komplexe</text><text x="240" y="135">Standardprojekte</text><text x="480" y="123" fill="#fff">Pionierprojekte 🔥</text><text x="240" y="278">Routineprojekte</text><text x="480" y="278">Potenzialprojekte</text></g>
+<g font-size="14" fill="#0a2540"><text x="60" y="122" text-anchor="middle">hoch</text><text x="60" y="278" text-anchor="middle">gering</text><text x="240" y="382" text-anchor="middle">geschlossen</text><text x="480" y="382" text-anchor="middle">offen</text>
+<text x="120" y="22" font-weight="700">soziale Komplexität ↑</text><text x="620" y="408" text-anchor="end" font-weight="700">Art der Aufgabenstellung →</text></g>
+</svg>
