@@ -1,0 +1,58 @@
+= Itp 1-Test notes (German)
+:toc: left
+:toclevels: 2
+:imagesdir: images
+
+== Was ist ein Projekt?
+
+=== 01.Kernmerkmale
+
+* Inhaltliches Ziel 
+    ** Ist das Ziel erreicht? -> Projekt zu Ende
+
+* Zeitliches Ziel
+    ** Befristet, keine Daueraufgabe wie bei einem RoutineProjekt
+    Anfang und Ende stehen fest.
+
+* Neuartigkeit
+    ** Programmiersprachen oder Technologien sind unbekannt ->
+    entstehen Schwierigkeiten etwas zu verstehen oder zu lernen
+    
+* Beschraenkte ressourcen
+    ** Wie viel Geld, Mitarbeiter oder Zeit hat man für dieses Projekt?
+
+* Komplexitaet
+    ** Viele Teilaufgaben hängen davon ab kommt drauf an ob genug Mitarbeiter mitmachen
+
+=== 02.Projekt vs RoutineAufgabe
+
+|===
+| Kriterium | Projekt | RoutineAufgabe
+| Ziel  |  Einmalig legt man fest, endet wenn es erreicht ist | Wiederholt sich in jedem Durchlauf 
+| Dauer |  Befristet hat eine bestimmte Zeitspanne für dieses Projekt | Dauerhaft kein Enddatum 
+| Neuartigkeit | Teile unbekannt, müssen erarbeitet werden | Ablauf ist eingespielt & Dokumentiert
+| ressourcen | man schaut das man so wenig Ressourcen wie möglich verwendent | Laufen im normalen Betrieb
+| Organisation | Eigenes Team mit verschiedene Rollen | Bestehende Zuständigkeit 
+| Risiko | Höher kann scheiter | Gering gut vorhersehbar
+|===
+
+=== 03.Die 5 Risikoarten
+* Technisches Realisierungsrisiko
+    ** geht es überhaupt zum bauen
+* Zeitliches Risiko
+    ** geht es sich überhaupt mit diesem Termin aus?
+* Aufwands Risiko
+    ** Kostet es vielleicht mehr Arbeit als gedacht?
+* Zielsetzungsrisiko
+    ** War das Ziel überhaupt richtig gesetzt?
+* Verwertbarkeitsrisiko
+    ** Wird dieses Projekt überhaupt genutzt in Zukunft
+
+=== 04. Einordnungsgrößen (Art des Projekts?)
+* Bedeutung -> Wie stark wirkt erfolg/Misserfolg?
+* Umfang -> Anzahl Aufgaben,Personen,Mittel
+* Anzahl der Projekte -> Einzel oder Regelfall?
+* Kontinuität -> Durchgehend oder zeitweise?
+* Intensität -> Vollzeit oder nebenher?
+
+
