@@ -32,7 +32,7 @@ Ganz unten gibt es einen Selbsttest mit Lösungen.
 
 === Definition
 
-*Emoji-Rätsel:* 1️⃣ einmalig + ⏳ zeitlich befristet + 🎯 spezifisches Ziel + 👥💶 begrenzte Ressourcen
+*Kurzformel:* einmalig + zeitlich befristet + spezifisches Ziel + begrenzte Ressourcen
 
 > Ein Projekt ist ein *einmaliges, zeitlich befristetes Vorhaben*, das ein *spezifisches Ziel* verfolgt und mit *begrenzten Ressourcen* (Zeit, Budget, Personal) umgesetzt wird.
 
@@ -77,16 +77,16 @@ Der Unterschied liegt *nicht in der Größe, sondern in der Einmaligkeit*.
 [cols="3,1,3",options="header"]
 |===
 | Vorhaben | Ergebnis | Warum
-| Wöchentliche SEW-Hausübung programmieren | ❌ Nein | Kommt jede Woche wieder. Eine Abgabefrist allein macht noch kein Projekt.
-| Team entwickelt bis Juni eine App für einen Linzer Sportverein | ✅ Ja | Einmalig, fixer Termin, klares Ziel, begrenzte Ressourcen
-| Jeden Tag Instagram-Stories für die Schule posten | ❌ Nein | Routinearbeit ohne Enddatum = Tagesgeschäft
-| Maturaball des Jahrgangs organisieren | ✅ Ja | Einmal, fixes Datum, klares Ziel, begrenztes Budget und Team
-| Jeden Morgen mit dem Bus zur HTL fahren | ❌ Nein | Wiederholt sich täglich, kein einmaliges Ergebnis
-| Schulwebsite bis zum Tag der offenen Tür neu gestalten | ✅ Ja | Einmaliger Relaunch mit Deadline und messbarem Ziel
-| IT-Abteilung behebt laufend Drucker- und WLAN-Probleme | ❌ Nein | Wiederkehrender Support = Betrieb bzw. Wartung
-| Für die Mathe-Schularbeit lernen | 🤔 Grenzfall | Ziel und Termin da, aber wiederholt sich jedes Semester. Mit Lerngruppe, Lernplan und Meilensteinen könnte es ein Projekt werden.
-| Schulserver auf neue Hardware umziehen | 🤔 Grenzfall | Einmalig und befristet, aber der Ablauf ist bekannt. Lohnt sich als Projekt erst bei vielen Beteiligten.
-| Schulwebsite jeden Monat aktualisieren | ❌ Nein | Gleiches Ziel, gleicher Ablauf, kein Ende
+| Wöchentliche SEW-Hausübung programmieren | Nein | Kommt jede Woche wieder. Eine Abgabefrist allein macht noch kein Projekt.
+| Team entwickelt bis Juni eine App für einen Linzer Sportverein | Ja | Einmalig, fixer Termin, klares Ziel, begrenzte Ressourcen
+| Jeden Tag Instagram-Stories für die Schule posten | Nein | Routinearbeit ohne Enddatum = Tagesgeschäft
+| Maturaball des Jahrgangs organisieren | Ja | Einmal, fixes Datum, klares Ziel, begrenztes Budget und Team
+| Jeden Morgen mit dem Bus zur HTL fahren | Nein | Wiederholt sich täglich, kein einmaliges Ergebnis
+| Schulwebsite bis zum Tag der offenen Tür neu gestalten | Ja | Einmaliger Relaunch mit Deadline und messbarem Ziel
+| IT-Abteilung behebt laufend Drucker- und WLAN-Probleme | Nein | Wiederkehrender Support = Betrieb bzw. Wartung
+| Für die Mathe-Schularbeit lernen | Grenzfall | Ziel und Termin da, aber wiederholt sich jedes Semester. Mit Lerngruppe, Lernplan und Meilensteinen könnte es ein Projekt werden.
+| Schulserver auf neue Hardware umziehen | Grenzfall | Einmalig und befristet, aber der Ablauf ist bekannt. Lohnt sich als Projekt erst bei vielen Beteiligten.
+| Schulwebsite jeden Monat aktualisieren | Nein | Gleiches Ziel, gleicher Ablauf, kein Ende
 |===
 
 === 03. Die 5 Risikoarten
@@ -189,7 +189,7 @@ TIP: Bei „Ordne ein und begründe“ immer: *Fachwort hinschreiben + ein Satz 
 <rect x="365" y="45" width="230" height="145" rx="12" fill="#ff5c8a" stroke="#0a2540" stroke-width="2"/>
 <rect x="125" y="200" width="230" height="145" rx="12" fill="#fde68a" stroke="#0a2540" stroke-width="2"/>
 <rect x="365" y="200" width="230" height="145" rx="12" fill="#fdba8c" stroke="#0a2540" stroke-width="2"/>
-<g font-size="18" font-weight="700" text-anchor="middle" fill="#0a2540"><text x="240" y="112">Komplexe</text><text x="240" y="135">Standardprojekte</text><text x="480" y="123" fill="#fff">Pionierprojekte 🔥</text><text x="240" y="278">Routineprojekte</text><text x="480" y="278">Potenzialprojekte</text></g>
+<g font-size="18" font-weight="700" text-anchor="middle" fill="#0a2540"><text x="240" y="112">Komplexe</text><text x="240" y="135">Standardprojekte</text><text x="480" y="123" fill="#fff">Pionierprojekte</text><text x="240" y="278">Routineprojekte</text><text x="480" y="278">Potenzialprojekte</text></g>
 <g font-size="14" fill="#0a2540"><text x="60" y="122" text-anchor="middle">hoch</text><text x="60" y="278" text-anchor="middle">gering</text><text x="240" y="382" text-anchor="middle">geschlossen</text><text x="480" y="382" text-anchor="middle">offen</text>
 <text x="120" y="22" font-weight="700">soziale Komplexität ↑</text><text x="620" y="408" text-anchor="end" font-weight="700">Art der Aufgabenstellung →</text></g>
 </svg>
@@ -260,7 +260,7 @@ Unterschreiben lassen, als PDF mit dem Namen `Klasse_Projektname_Antrag` an die 
 
 [cols="1,2,2",options="header"]
 |===
-| | 🐸 BWL | 🦅 VWL
+| | BWL | VWL
 | Fokus | Der *einzelne Betrieb* (Froschperspektive) | Die *Gesamtwirtschaft* (Vogelperspektive)
 | Ziel | Interne Prozesse optimieren (Kosten, Marketing, Personal) | Inflation, Arbeitslosigkeit, Wachstum untersuchen
 | Gemeinsam 2+| Das *ökonomische Prinzip*: optimaler Einsatz knapper Güter
@@ -302,10 +302,10 @@ Die größten Probleme bei Softwareprojekten sind *nicht technisch*, sondern lie
 [cols="1,2,2",options="header"]
 |===
 | Baumeister | Fehler | Moral: bewahrt das Team davor, …
-| 📏 Zauderer | Plant und plant, verbraucht das Gold für Pläne und Normen | … Dummheiten zu begehen
-| ⛏️ Mutiger | Baut sofort los, das Atrium stürzt ein | … stehen zu bleiben
-| 🧩 Agiler | Legt sich nicht fest, Bausteine passen nicht zusammen | … unbeweglich zu werden
-| 🦉 Weiser | Weiß viel, tut wenig | bringt Erfahrung ein, schlichtet und vereint
+| Zauderer | Plant und plant, verbraucht das Gold für Pläne und Normen | … Dummheiten zu begehen
+| Mutiger | Baut sofort los, das Atrium stürzt ein | … stehen zu bleiben
+| Agiler | Legt sich nicht fest, Bausteine passen nicht zusammen | … unbeweglich zu werden
+| Weiser | Weiß viel, tut wenig | bringt Erfahrung ein, schlichtet und vereint
 |===
 
 Am Ende planen alle gemeinsam: *kühn und machbar zugleich*, offen für Veränderung und trotzdem stabil.
@@ -315,9 +315,9 @@ Am Ende planen alle gemeinsam: *kühn und machbar zugleich*, offen für Verände
 [cols="1,3,1",options="header"]
 |===
 | Faktor | Bedeutung | Erfolg
-| 🌟 Good Sponsor | Die Seele des Projekts: Auftraggeber:in sagt, was sie will, entscheidet und nimmt ab | 67 % (18 % bei Unklarheit)
-| 👥 Good Team | Das Arbeitspferd, kleine Teams. Am zweitleichtesten zu verbessern | 66 % (1 % bei Problemen)
-| 🏢 Good Place | Die Organisation rundherum. *Am schwersten* zu verbessern | 50 % (23 % bei Strukturproblemen)
+| Good Sponsor | Die Seele des Projekts: Auftraggeber:in sagt, was sie will, entscheidet und nimmt ab | 67 % (18 % bei Unklarheit)
+| Good Team | Das Arbeitspferd, kleine Teams. Am zweitleichtesten zu verbessern | 66 % (1 % bei Problemen)
+| Good Place | Die Organisation rundherum. *Am schwersten* zu verbessern | 50 % (23 % bei Strukturproblemen)
 |===
 
 == Vorgehensmodelle
@@ -326,8 +326,8 @@ Am Ende planen alle gemeinsam: *kühn und machbar zugleich*, offen für Verände
 
 === Vorgehensmodell vs. PM-Methode
 
-* 🛣️ *Vorgehensmodell = der Weg:* „Wir gehen von A nach B, dann nach C.“ → gibt die Struktur vor
-* 🚗 *PM-Methode = das Fahrzeug und die konkreten Schritte:* „Mit dem Auto, 100 km/h, den Schildern nach.“ → praktische Umsetzung
+* *Vorgehensmodell = der Weg:* „Wir gehen von A nach B, dann nach C.“ → gibt die Struktur vor
+* *PM-Methode = das Fahrzeug und die konkreten Schritte:* „Mit dem Auto, 100 km/h, den Schildern nach.“ → praktische Umsetzung
 * Kombination: Wasserfall als Weg, Scrum-Techniken innerhalb der Phasen. *Scrum* ist eine *Methode*, die auf einem *iterativen Vorgehensmodell* basiert.
 
 === Übersicht
@@ -356,7 +356,7 @@ Am Ende planen alle gemeinsam: *kühn und machbar zugleich*, offen für Verände
 
 [cols="1,2,2,2",options="header"]
 |===
-| | 🌊 Wasserfall | ✔️ V-Modell | 🌀 Spiralmodell
+| | Wasserfall | V-Modell | Spiralmodell
 | Ablauf | Streng sequenziell | Sequenziell mit parallelen Testphasen (links Entwicklung, rechts Test) | Iterativ, zyklisch, jeder Zyklus beginnt mit Risikoanalyse
 | Fokus | Planmäßigkeit | Qualitätssicherung und Testen | Risikomanagement
 | Flexibilität | Gering | Gering | Hoch
