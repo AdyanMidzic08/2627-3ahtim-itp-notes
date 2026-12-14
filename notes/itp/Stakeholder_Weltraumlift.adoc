@@ -1,0 +1,222 @@
+= Stakeholderanalyse: Weltraumlift Ecuador 2075
+Strategy Task Force
+:toc: left
+:toclevels: 2
+:toc-title: Inhalt
+:imagesdir: ../images
+
+== Ausgangslage
+
+2075 will ein internationales Industrie-Konsortium will den ersten echten Weltraumlift bauen: eine dünne Carbon-Struktur, die am Äquator steht und 36.000 km hoch bis in die geostationäre Umlaufbahn reicht.
+Gebaut wird er in Ecuador. Das liegt an der Lage am Äquator, an den niedrigen Löhnen und an einem Präsidenten, der in die Geschichtsbücher will.
+Vor Ort gibt es deshalb viel Streit, und wir sollen als Strategy Task Force klären, wer hier mitredet.
+
+== Brainstorming: alle Stakeholder
+
+Erst einmal alles, was uns eingefallen ist, ohne zu bewerten.
+
+=== Politik und Staat
+* Präsident und Regierung Ecuadors
+* Parlament und Opposition in Ecuador
+* Provinz- und Gemeindeverwaltungen am Standort
+* Militär, Polizei und Küstenwache
+* Nachbarländer (Kolumbien, Peru, Brasilien)
+* Großmächte (USA, China, EU, Indien, Russland)
+* Andere Äquatorländer, die nicht ausgewählt wurden (Kenia, Indonesien, Brasilien, Gabun)
+* UN und UNOOSA (Weltraumrecht), ITU (Orbitplätze und Funkfrequenzen), ICAO (Luftraum)
+* Nationale Raumfahrtagenturen (NASA, ESA, CNSA, ISRO)
+* Zukünftige Regierungen Ecuadors nach der nächsten Wahl
+
+=== Wirtschaft und Finanzen
+* Industrie-Konsortium und seine Mitgliedsfirmen
+* Investoren, Banken, Staatsfonds
+* Versicherungen und Rückversicherer
+* Carbon- und Materialhersteller, Bauunternehmen
+* Lokale Zulieferer, Handwerksbetriebe, Gastronomie
+* Raketen- und Raumfahrtfirmen (verlieren Aufträge)
+* Satellitenbetreiber, Telekom, Weltraumbergbau
+* Weltraumtourismus-Anbieter
+* Tourismusbranche Ecuadors (Galápagos, Amazonas)
+* Fluggesellschaften und Schifffahrt (Sperrzonen)
+* Grundstücksbesitzer und Immobilienspekulanten
+
+=== Gesellschaft
+* Indigene Völker am Standort
+* Lokale Bevölkerung und Anrainer
+* Arbeitskräfte und Gewerkschaften
+* Gastarbeiter aus dem Ausland
+* Kirchen und religiöse Gruppen
+* Schulen und Universitäten in Ecuador
+* Forschungseinrichtungen weltweit
+* Medien, Influencer, Weltöffentlichkeit
+* Zukünftige Weltraumtouristen und Passagiere
+
+=== Umwelt
+* Umweltschutzorganisationen (z. B. Greenpeace, WWF)
+* Naturschutzgebiete und Nationalparks
+* Klimaforschung (Atmosphäre, Wetter)
+* Astronomen (Lichtverschmutzung, Störung von Beobachtungen)
+
+=== Sicherheit und Risiko
+* Katastrophenschutz und Rettungsdienste
+* Überwachung von Weltraumschrott
+* Hacker, Saboteure, Terrorgruppen (als Bedrohung)
+* Militär anderer Staaten (mögliche militärische Nutzung)
+* Gerichte und Anwälte (Klagen, Haftung)
+
+== Top 10 Stakeholder
+
+Ausgewählt haben wir danach, wie stark jemand das Projekt fördern oder stoppen kann und wie sehr er selbst betroffen ist.
+
+[cols="1,4,8"]
+|===
+| Rang | Stakeholder | Warum wichtig?
+
+| *1* | Industrie-Konsortium | plant, baut und finanziert den Lift
+| *2* | Präsident und Regierung Ecuadors | vergibt Land und Genehmigungen und gibt politische Rückendeckung
+| *3* | Indigene Völker | direkt betroffen, rechtlich geschützt, können blockieren
+| *4* | Andere Staaten und Großmächte | Sanktionen, Orbitrechte, Druck über die UN
+| *5* | Versicherungen | ohne Versicherung gibt es keine Finanzierung
+| 6 | Investoren und Banken | geben das Kapital und ziehen sich bei Risiko zurück
+| 7 | Lokale Bevölkerung und Arbeitskräfte | entscheiden über die Akzeptanz vor Ort
+| 8 | Umweltschutzorganisationen | Klagen, Kampagnen, Imageschaden
+| 9 | UN, UNOOSA und ITU | Weltraumrecht und Vergabe der Orbitplätze
+| 10 | Medien und Öffentlichkeit | bestimmen, wie die Welt das Projekt sieht
+|===
+
+== Analyse der Top 5
+
+Macht und Interesse haben wir zusätzlich von 1 bis 10 bewertet, damit wir die fünf in der Matrix einordnen können.
+
+[cols="3,3,3,2,3,3"]
+|===
+| Stakeholder | Ziele / Interessen | Macht / Einfluss | Haltung | Befürchtungen | Was wir anbieten
+
+| *1 Industrie-Konsortium*
+| Gewinn, Technologieführerschaft, Bau im Zeitplan
+| sehr hoch: Geld, Know-how, Personal +
+*Macht 8,5 / Interesse 9,5*
+| Pro
+| Kosten laufen davon, Verzögerungen, politische Instabilität
+| stabile Rahmenbedingungen, ein klares Risikomanagement
+
+| *2 Regierung Ecuadors*
+| Prestige, Wirtschaftswachstum, Jobs, Wiederwahl
+| sehr hoch: Gesetze, Land, Polizei +
+*Macht 8 / Interesse 8*
+| Pro
+| Proteste, Machtverlust, Abhängigkeit vom Ausland
+| sichtbare Erfolge, Gewinnbeteiligung, Jobs für Einheimische
+
+| *3 Indigene Völker*
+| Land, Kultur und Natur erhalten, mitreden dürfen
+| mittel bis hoch: Recht auf Konsultation (ILO 169), Blockaden, Klagen +
+*Macht 6,5 / Interesse 9,5*
+| Contra
+| Vertreibung, Zerstörung von Wald und heiligen Orten
+| Mitbestimmung, Entschädigung, Schutzzonen, Arbeitsplätze
+
+| *4 Andere Staaten*
+| eigener Zugang zum Weltraum, kein Machtverlust
+| hoch: Sanktionen, Einfluss in der UN +
+*Macht 8 / Interesse 3,5*
+| neutral bis contra
+| ein Land kontrolliert den Weg ins All, militärische Nutzung
+| fairer Zugang für alle Staaten, garantiert zivile Nutzung
+
+| *5 Versicherungen*
+| Risiko berechnen können, gute Prämien
+| hoch: ohne Versicherung kein Projekt +
+*Macht 7 / Interesse 4*
+| neutral
+| ein „36.000-km-Unfall“ ohne jede Erfahrung damit
+| Daten, Simulationen, staatliche Haftungsgarantien
+|===
+
+ifdef::backend-pdf[]
+<<<
+endif::[]
+== Power-Interest-Matrix
+
+ifdef::backend-pdf[]
+image::power-interest.svg[Power-Interest-Matrix,width=80%,align=center]
+endif::[]
+ifndef::backend-pdf[]
+++++
+<svg style="width:100%;max-width:600px;height:auto;display:block;margin:1em 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" font-family="Helvetica,Arial,sans-serif">
+<rect width="600" height="500" fill="#fff"/>
+<rect x="80" y="40" width="240" height="200" fill="#fef3c7"/>
+<rect x="320" y="40" width="240" height="200" fill="#fee2e2"/>
+<rect x="80" y="240" width="240" height="200" fill="#f1f5f9"/>
+<rect x="320" y="240" width="240" height="200" fill="#dbeafe"/>
+<rect x="80" y="40" width="480" height="400" fill="none" stroke="#0a2540" stroke-width="2"/>
+<path d="M320 40V440M80 240H560" stroke="#0a2540" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g font-size="15" font-weight="700" fill="#0a2540"><text x="90" y="62">KEEP SATISFIED</text><text x="550" y="62" text-anchor="end">MANAGE CLOSELY</text><text x="90" y="430">MONITOR</text><text x="550" y="430" text-anchor="end">KEEP INFORMED</text></g>
+<g font-size="12" fill="#475569"><text x="90" y="78">zufriedenstellen</text><text x="550" y="78" text-anchor="end">eng einbinden</text><text x="90" y="414">beobachten</text><text x="550" y="414" text-anchor="end">informieren</text></g>
+<g fill="#0a2540"><circle cx="536" cy="100" r="8"/><circle cx="464" cy="120" r="8"/><circle cx="536" cy="180" r="8" fill="#b91c1c"/><circle cx="248" cy="120" r="8" fill="#b45309"/><circle cx="272" cy="160" r="8" fill="#b45309"/></g>
+<g font-size="14" font-weight="700" fill="#0a2540"><text x="526" y="105" text-anchor="end">1 Konsortium</text><text x="454" y="125" text-anchor="end">2 Regierung</text><text x="526" y="185" text-anchor="end">3 Indigene Völker</text><text x="238" y="125" text-anchor="end">4 Andere Staaten</text><text x="262" y="165" text-anchor="end">5 Versicherungen</text></g>
+<g font-size="14" fill="#0a2540"><text x="320" y="470" text-anchor="middle" font-weight="700">Interesse</text><text x="90" y="470">gering</text><text x="550" y="470" text-anchor="end">hoch</text><text transform="translate(40 240) rotate(-90)" text-anchor="middle" font-weight="700">Macht / Einfluss</text><text transform="translate(60 430) rotate(-90)">gering</text><text transform="translate(60 80) rotate(-90)" text-anchor="end">hoch</text></g>
+</svg>
+++++
+endif::[]
+
+[cols="1,3,3"]
+|===
+| | geringes Interesse | hohes Interesse
+
+| *hohe Macht*
+| *Keep Satisfied:* andere Staaten, Versicherungen
+| *Manage Closely:* Konsortium, Regierung Ecuadors, indigene Völker
+
+| *geringe Macht*
+| *Monitor:* keiner der Top 5
+| *Keep Informed:* keiner der Top 5
+|===
+
+Alle fünf haben viel Macht, deshalb bleiben die unteren Felder leer. Aus den Plätzen 6 bis 10 würden dort die lokale Bevölkerung, die Umweltorganisationen und die Medien landen (Keep Informed).
+
+Die indigenen Völker haben weniger Geld und weniger politischen Einfluss als die Regierung. Trotzdem stehen sie bei „Manage Closely“: Mit ihrem Recht auf Konsultation, mit Klagen und Blockaden können sie den Bau stoppen.
+Andere Staaten und Versicherungen sind nicht jeden Tag mit dem Projekt beschäftigt. Wenn sie aber unzufrieden sind, kommen Sanktionen oder es gibt keinen Versicherungsschutz, und dann steht das Projekt.
+
+== Kommunikationsplan für die Top 5
+
+[cols="2,2,3,2,4"]
+|===
+| Stakeholder | Strategie | Kanal | Wie oft? | Kernbotschaft
+
+| *Konsortium*
+| Manage Closely
+| Lenkungsausschuss, Projekt-Dashboard
+| wöchentlich
+| „Zeit, Kosten und Risiken haben wir im Griff.“
+
+| *Regierung Ecuadors*
+| Manage Closely
+| persönliche Treffen, gemeinsame Pressekonferenzen
+| monatlich
+| „Ecuador wird das Tor ins All.“
+
+| *Indigene Völker*
+| Manage Closely
+| eigener Konsultationsrat, Versammlungen vor Ort in ihrer Sprache
+| monatlich und vor jeder wichtigen Entscheidung
+| „Nichts über euch ohne euch.“
+
+| *Andere Staaten*
+| Keep Satisfied
+| Diplomatie, UN-Gremien, Angebot von Nutzungsverträgen
+| vierteljährlich
+| „Der Lift steht allen offen.“
+
+| *Versicherungen*
+| Keep Satisfied
+| Risikoberichte, unabhängige Gutachten, Testdaten
+| vierteljährlich
+| „Das Risiko lässt sich messen und absichern.“
+|===
+
+== Fazit
+
+Am heikelsten sind die indigenen Völker. Sie sind dagegen und können den Bau aufhalten, und wenn sie nicht wirklich mitbestimmen dürfen, gibt es Proteste und Klagen.
+Konsortium und Regierung sind sowieso dafür, die müssen wir nur bei Laune halten.
+Andere Staaten und Versicherungen bekommen vom Alltag auf der Baustelle wenig mit. Trotzdem kann jede der beiden Gruppen das Projekt blockieren, also brauchen wir fairen Zugang für alle Länder und gute Risikodaten.
