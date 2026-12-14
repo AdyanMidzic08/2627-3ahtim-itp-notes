@@ -1,5 +1,4 @@
 = Stakeholderanalyse: Weltraumlift Ecuador 2075
-Strategy Task Force
 :toc: left
 :toclevels: 2
 :toc-title: Inhalt
@@ -9,11 +8,11 @@ Strategy Task Force
 
 2075 will ein internationales Industrie-Konsortium will den ersten echten Weltraumlift bauen: eine dünne Carbon-Struktur, die am Äquator steht und 36.000 km hoch bis in die geostationäre Umlaufbahn reicht.
 Gebaut wird er in Ecuador. Das liegt an der Lage am Äquator, an den niedrigen Löhnen und an einem Präsidenten, der in die Geschichtsbücher will.
-Vor Ort gibt es deshalb viel Streit, und wir sollen als Strategy Task Force klären, wer hier mitredet.
+Vor Ort gibt es deshalb viel Streit. Als Strategy Task Force soll ich herausfinden, wer hier alles mitredet und wie ich mit diesen Leuten umgehe.
 
 == Brainstorming: alle Stakeholder
 
-Erst einmal alles, was uns eingefallen ist, ohne zu bewerten.
+Erst einmal alles, was mir eingefallen ist, ohne zu bewerten.
 
 === Politik und Staat
 * Präsident und Regierung Ecuadors
@@ -66,7 +65,7 @@ Erst einmal alles, was uns eingefallen ist, ohne zu bewerten.
 
 == Top 10 Stakeholder
 
-Ausgewählt haben wir danach, wie stark jemand das Projekt fördern oder stoppen kann und wie sehr er selbst betroffen ist.
+Ausgewählt habe ich danach, wie stark jemand das Projekt fördern oder stoppen kann und wie sehr er selbst betroffen ist.
 
 [cols="1,4,8"]
 |===
@@ -86,11 +85,11 @@ Ausgewählt haben wir danach, wie stark jemand das Projekt fördern oder stoppen
 
 == Analyse der Top 5
 
-Macht und Interesse haben wir zusätzlich von 1 bis 10 bewertet, damit wir die fünf in der Matrix einordnen können.
+Macht und Interesse habe ich zusätzlich von 1 bis 10 bewertet, damit ich die fünf in der Matrix einordnen kann.
 
 [cols="3,3,3,2,3,3"]
 |===
-| Stakeholder | Ziele / Interessen | Macht / Einfluss | Haltung | Befürchtungen | Was wir anbieten
+| Stakeholder | Ziele / Interessen | Macht / Einfluss | Haltung | Befürchtungen | Angebot an sie
 
 | *1 Industrie-Konsortium*
 | Gewinn, Technologieführerschaft, Bau im Zeitplan
@@ -188,7 +187,7 @@ Andere Staaten und Versicherungen sind nicht jeden Tag mit dem Projekt beschäft
 | Manage Closely
 | Lenkungsausschuss, Projekt-Dashboard
 | wöchentlich
-| „Zeit, Kosten und Risiken haben wir im Griff.“
+| „Zeit, Kosten und Risiken sind im Griff.“
 
 | *Regierung Ecuadors*
 | Manage Closely
@@ -217,6 +216,6 @@ Andere Staaten und Versicherungen sind nicht jeden Tag mit dem Projekt beschäft
 
 == Fazit
 
-Am heikelsten sind die indigenen Völker. Sie sind dagegen und können den Bau aufhalten, und wenn sie nicht wirklich mitbestimmen dürfen, gibt es Proteste und Klagen.
-Konsortium und Regierung sind sowieso dafür, die müssen wir nur bei Laune halten.
-Andere Staaten und Versicherungen bekommen vom Alltag auf der Baustelle wenig mit. Trotzdem kann jede der beiden Gruppen das Projekt blockieren, also brauchen wir fairen Zugang für alle Länder und gute Risikodaten.
+Am meisten Sorgen machen mir die indigenen Völker. Sie sind gegen das Projekt und können den Bau aufhalten. Wenn sie nicht wirklich mitbestimmen dürfen, rechne ich mit Protesten und Klagen.
+Konsortium und Regierung sind sowieso dafür, die muss man nur bei Laune halten.
+Bei anderen Staaten und Versicherungen würde ich früh ansetzen: Wer allen Ländern fairen Zugang verspricht und gute Risikodaten liefert, nimmt ihnen die Gründe für Sanktionen oder eine Absage.
