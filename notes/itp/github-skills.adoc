@@ -172,3 +172,83 @@ Führt einen Commit durch, um die Änderungen zu speichern.
 4. Erstelle einen Pull Request für den zweiten Branch.
 5. Versuche, den zweiten Pull Request zu mergen. GitHub wird einen Merge-Konflikt anzeigen.
 
+
+=== 3.1.1 Was ist ein Merge-Konflikt?
+Ein Merge-Konflikt entsteht, wenn auf zwei Branches *dieselbe Stelle in derselben Datei* unterschiedlich geändert wurde. Git kann nicht selbst entscheiden, welche Version richtig ist – ein Mensch muss entscheiden.
+
+In der Übung:
+
+* `main`: in `resume.md` unter _Leadership_ wurde `- Built internal tools` hinzugefügt.
+* `my-resume`: an derselben Stelle wurde `- Contributed to open source projects` hinzugefügt.
+
+=== 3.1.2 Pull Request erstellen
+Base `main`, Compare `my-resume`, Titel „Resolve a merge conflict“.
+
+```
+gh pr create --base main --head my-resume --title "Resolve a merge conflict"
+```
+GitHub zeigt danach: _This branch has conflicts that must be resolved_.
+
+== 3.2 Activity 2: Resolve a merge conflict
+
+=== 3.2.1 Drei Möglichkeiten
+1. Version vom Base-Branch (`main`) übernehmen.
+2. Version vom Compare-Branch (`my-resume`) übernehmen.
+3. Beide Änderungen manuell kombinieren.
+
+=== 3.2.2 Konflikt sichtbar machen
+Auf GitHub: im Pull Request auf *Resolve conflicts* klicken. Über die Kommandozeile wird `main` in `my-resume` gemergt (Reverse Merge):
+
+```
+git checkout my-resume
+git merge main
+```
+Ausgabe: `CONFLICT (content): Merge conflict in resume.md`
+
+=== 3.2.3 Konfliktmarker lesen
+```
+<<<<<<< my-resume
+- Contributed to open source projects
+=======
+- Built internal tools
+>>>>>>> main
+```
+* Zwischen `<<<<<<<` und `=======`: Version vom Compare-Branch (`my-resume`).
+* Zwischen `=======` und `>>>>>>>`: Version vom Base-Branch (`main`).
+
+=== 3.2.4 Konflikt auflösen
+Laut Übung wird die Version von `my-resume` behalten: den Teil von `main` löschen und alle Marker entfernen. Übrig bleibt:
+
+```
+- Contributed to open source projects
+```
+Auf GitHub: *Mark as resolved* → *Commit merge*. Über die Kommandozeile:
+
+```
+git checkout --ours resume.md
+git add resume.md
+git commit --no-edit
+git push origin my-resume
+```
+`--ours` nimmt die Version des aktuellen Branches (`my-resume`), `--theirs` die vom gemergten Branch (`main`).
+
+TIP: Das Auflösen merged den Pull Request noch *nicht*. Es entsteht nur ein Merge-Commit im Compare-Branch, damit man die Lösung vor dem Merge testen kann.
+
+== 3.3 Activity 3: Merge your pull request
+Im Pull Request auf *Merge pull request* klicken (optional danach den Branch `my-resume` löschen).
+
+```
+gh pr merge <nummer> --merge
+```
+
+=== 3.3.1 Ablauf
+```
+main:       Initial ── Start exercise ── Add internal experience ─────────────── Merge PR
+                 \                                              \               /
+my-resume:        Add open source experience ────────────────── Konflikt gelöst
+```
+
+=== 3.3.2 Merksätze
+* Konflikte entstehen nur, wenn *dieselben Zeilen* auf beiden Branches geändert wurden.
+* Vor dem Commit müssen *alle* Marker (`<<<<<<<`, `=======`, `>>>>>>>`) entfernt sein.
+* Zuerst den Konflikt im Feature-Branch lösen, dann den Pull Request in `main` mergen.
